@@ -8,7 +8,7 @@
 // @icon         https://www.bilibili.com/favicon.ico
 // @run-at       document-idle
 // @grant        none
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // ==/UserScript==
 (function () {
   "use strict";
